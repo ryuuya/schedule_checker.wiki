@@ -19,6 +19,6 @@
 　・id　：　integer<p>
 　・color_code　：　string<p>
 　・create.update　：　timestamps<p>
-<h4>■weather_icon</h4>
+<h4>■weather_icons</h4>
 　・id　：　integer<p>
 　・icon_url　：　string<p>
