@@ -10,15 +10,11 @@
 　・title　：　string<p>
 　・detail　：　text<p>
 　・color_id　：　integer<p>
-　・schedule_date　：　date<p>
-　・schedule_start　：　time<p>
-　・schedule_end　：　time<p>
+　・start_at　：　datetime<p>
+　・end_at　：　datetime<p>
 　・user_id　：　integer<p>
 　・create.update　：　timestamps<p>
 <h4>■colors</h4>
 　・id　：　integer<p>
 　・color_code　：　string<p>
 　・create.update　：　timestamps<p>
-<h4>■weather_icons</h4>
-　・id　：　integer<p>
-　・icon_url　：　string<p>
