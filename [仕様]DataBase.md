@@ -6,11 +6,12 @@
 　・password　：　string<p>
 　・create.update　：　timestamps<p>
 <h4>■plans</h4>
-　・id<p>
-　・title<p>
-　・detail<p>
-　・color<p>
-　・schedule_date<p>
-　・schedule_start<p>
-　・schedule_end<p>
-　・user_id<p>
+　・id　：　integer<p>
+　・title　：　string<p>
+　・detail　：　text<p>
+　・color_id　：　integer<p>
+　・schedule_date　：　date<p>
+　・schedule_start　：　time<p>
+　・schedule_end　：　time<p>
+　・user_id　：　integer<p>
+　・create.update　：　timestamps<p>
