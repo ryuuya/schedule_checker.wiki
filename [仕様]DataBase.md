@@ -2,6 +2,7 @@
 <h2>データベース<\h2><p>
 <h4>■users</h4><p>
 　・id　：　integer<p>
+　・user_id　：　string<p>
 　・name　：　string<p>
 　・address　：　string<p>
 　・password　：　string<p>
